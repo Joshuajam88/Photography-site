@@ -1,92 +1,26 @@
-# 📷 Frame & Field Photography
+# Frame & Field Photography Portfolio
 
-A modern photography portfolio website built with React.js and Vite. Frame & Field provides an elegant space for photographers to showcase their work, share visual stories, and connect with potential clients.
+A responsive React and Vite photography portfolio with a featured image, filterable gallery, full screen photo viewer, studio information and email inquiry link.
 
-## ✨ Features
+## Start locally
 
-- **Cinematic Homepage** — A large featured photograph with elegant typography.
-- **Photo Gallery** — A spacious gallery showcasing photography in different formats.
-- **Category Filters** — Browse landscapes, portraits, architecture, and editorial photography.
-- **Full Screen Viewer** — Open photographs and navigate using buttons or keyboard controls.
-- **Responsive Design** — Designed for desktop, tablet, and mobile devices.
-- **Smooth Transitions** — Subtle animations and hover effects.
-- **About Section** — Introduce the photographer and their creative approach.
-- **Contact Section** — Allow clients to send booking inquiries by email.
+Install Node.js 20.19 or newer, or Node.js 22.12 or newer. In this folder run
 
-## 🛠️ Technologies Used
-
-- React.js
-- Vite
-- JavaScript
-- HTML5
-- CSS3
-
-## 📁 Project Structure
-
-```text
-photographer-site/
-├── public/
-├── src/
-│   ├── App.jsx
-│   ├── main.jsx
-│   ├── data.js
-│   └── styles.css
-├── index.html
-├── package.json
-└── README.md
-```
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-Install Node.js 20.19+ or 22.12+ and npm.
-
-### Installation
-
-Clone the repository and open the project folder.
-
-Install dependencies.
-
-```bash
+```sh
 npm install
-```
-
-Start the development server.
-
-```bash
 npm run dev
 ```
 
-Open the local URL displayed in your terminal.
+Open the local address printed by Vite. To create a production build, run `npm run build`. The output is in `dist/`.
 
-## 🖼️ Customization
+## Add your photographs
 
-Edit `src/data.js` to change the studio name, email address, featured image, gallery categories, and photographs.
+Edit `src/data.js`. Change the studio name, email and hero image in `studio`. Each gallery entry has a title, category, image ID, shape and descriptive text. Add as many entries as you need. Use the categories listed in `categories`, or update that list too.
 
-Each gallery entry includes a title, category, image identifier, and description.
+The starter uses remote Unsplash sample images. To use local photos, put them in `public/photos/` and replace the `imageUrl` helper with a function returning the appropriate local path. For example, change an entry's `id` to `/photos/my-photo.jpg` and return `id` from `imageUrl`. Set `studio.hero` to a local image path as well.
 
-The starter uses sample images hosted by Unsplash. You can replace them with your own photography.
+The viewer supports the arrow keys and Escape. Gallery images load as needed. The site needs an internet connection for the sample images and Google Fonts. System fonts are available as fallbacks.
 
-## 🌐 Deployment
+## Deploy to Vercel
 
-Build the production website using
-
-```bash
-npm run build
-```
-
-The production files will appear in the `dist` folder.
-
-To deploy on Vercel, connect your GitHub repository and select the Vite framework preset.
-
-- **Build command** — `npm run build`
-- **Output directory** — `dist`
-
-## 📄 License
-
-Add your preferred license before distributing the project. Ensure you have permission to use any photographs you upload.
-
----
-
-Built with React.js and a passion for visual storytelling.
+Push this folder to a Git repository, with `package.json` at the repository root. Import the repository in Vercel and choose the Vite preset. The build command is `npm run build` and the output directory is `dist`.
