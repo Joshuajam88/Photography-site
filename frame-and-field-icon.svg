@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Frame &amp; Field aperture logo</title>
+  <desc id="desc">A simple green camera aperture mark on a transparent background.</desc>
+  <g fill="none" stroke="#47634f" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="256" cy="256" r="215" stroke="#a8b2a5" stroke-width="8"/>
+    <circle cx="256" cy="256" r="154" stroke="#47634f" stroke-width="5"/>
+    <path stroke-width="19" d="m304 55-96 178m230-41H231m168 240-96-178m-62 203 96-178M54 297h215M112 105l96 178"/>
+  </g>
+</svg>
