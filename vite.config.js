@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
     plugins: [react()],
-    base: process.env.GITHUB_ACTIONS === 'true' ? '/photographer-site/' : '/',
+    base: process.env.GITHUB_ACTIONS === 'true' ? '/Photography-site/' : '/',
     server: {
         host: '0.0.0.0',
         port: 5100,
